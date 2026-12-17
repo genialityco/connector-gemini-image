@@ -1,0 +1,20 @@
+{
+  "name": "gemini-imagenes-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Conector MCP para generar y editar imágenes con Gemini desde claude.ai, alojado en Netlify",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test \"test/*.test.mjs\""
+  },
+  "dependencies": {
+    "@modelcontextprotocol/ext-apps": "^1.7.5",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@netlify/blobs": "^11.1.13",
+    "zod": "^4.6.7"
+  }
+}
